@@ -69,7 +69,7 @@ public class LoginService {
 
         Login login = existingLogin.get();
         login.setId(id);
-        login.setExtension(updateLoginDto.getExtension());
+        login.setExtension(updateLoginDto.getExtension()); // solo se puede actualizar la extensión, el tipo de movimiento y la fecha no se pueden modificar
         return toResponseDto(loginRepository.save(login));
     }
 
