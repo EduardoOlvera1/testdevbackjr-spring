@@ -12,7 +12,7 @@ import com.eduardo.testdevbackjr.services.LoginService;
 
 @RestController
 @RequestMapping("/reports")
-public class ReportController {
+public class ReportController { // responsabilidades individuales: esta clase se encarga exclusivamente de manejar las solicitudes relacionadas con los reportes, delegando toda la lógica de negocio al LoginService, lo que facilita el mantenimiento y la escalabilidad del código
     
     private final LoginService loginService;
 
